@@ -1,0 +1,13 @@
+Dossier du topic : skincare
+
+Déposez ici vos visuels pour ce thème :
+- Images : .jpg .jpeg .png .webp .avif
+- Vidéos / reels : .mp4 .webm .mov (1 ou 2 max)
+
+Ils apparaitront AUTOMATIQUEMENT dans la galerie du site,
+triés par ordre alphabetique du nom de fichier.
+
+Astuce : nommez vos fichiers 01-xxx.jpg, 02-xxx.jpg... pour
+controler l'ordre d'affichage.
+
+(Ce fichier .txt n'est pas affiche sur le site, vous pouvez le laisser.)

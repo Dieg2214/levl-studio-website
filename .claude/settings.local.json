@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"/opt/homebrew/bin:$PATH\")",
+      "Bash(npm install)",
+      "Bash(export PATH=\"/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin\")",
+      "Bash(/usr/bin/tail -20)",
+      "Bash(npm audit)",
+      "Bash(/usr/bin/head -30)",
+      "Bash(npm run build)"
+    ]
+  }
+}
