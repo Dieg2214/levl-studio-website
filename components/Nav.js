@@ -51,7 +51,7 @@ export default function Nav() {
             </a>
           ))}
           <a
-            href="mailto:hello@levl-studio.com"
+            href="#contact"
             className="nav__cta"
             onClick={() => setOpen(false)}
           >
