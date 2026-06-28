@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Image from "next/image";
 
 // ─────────────────────────────────────────────────────────────
 //  Gallery — galerie filtrable par TOPIC.
@@ -123,11 +124,11 @@ export default function Gallery({ items = [], topics = [] }) {
                     </span>
                   </>
                 ) : (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
+                  <Image
                     src={item.src}
                     alt={`${item.topic} — LEVL Studio`}
-                    loading="lazy"
+                    fill
+                    sizes="(max-width: 540px) 100vw, (max-width: 880px) 50vw, 33vw"
                     className="card__media"
                   />
                 )}
